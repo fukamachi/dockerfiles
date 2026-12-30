@@ -8,15 +8,18 @@
 ```
 $ docker pull fukamachi/sbcl
 $ docker run -it --rm fukamachi/sbcl
-$ docker pull fukamachi/sbcl:2.6.10
-$ docker run -it --rm fukamachi/sbcl:2.6.10
+$ docker pull fukamachi/sbcl:2.6.11
+$ docker run -it --rm fukamachi/sbcl:2.6.11
 ```
 
 ## Supported tags
 
-- `2.6.11`, `2.6.11-debian`, `latest`, `latest-debian`
-- `2.6.11-ubuntu`, `latest-ubuntu`
-- `2.6.11-alpine`, `latest-alpine`
+- `2.7.0`, `2.7.0-debian`, `latest`, `latest-debian`
+- `2.7.0-ubuntu`, `latest-ubuntu`
+- `2.7.0-alpine`, `latest-alpine`
+- `2.6.11`, `2.6.11-debian`
+- `2.6.11-alpine`
+- `2.6.11-ubuntu`
 - `2.6.10`, `2.6.10-debian`
 - `2.6.10-alpine`
 - `2.6.10-ubuntu`
@@ -357,5 +360,5 @@ $ docker run -it --rm fukamachi/sbcl:2.6.10
 ## Building by your own
 
 ```
-$ docker build -t sbcl:2.6.10 --build-arg VERSION=2.6.10 sbcl/debian/
+$ docker build -t sbcl:2.6.11 --build-arg VERSION=2.6.11 sbcl/debian/
 ```
